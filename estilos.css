@@ -28,6 +28,7 @@ h1 {
 .c1 {
   display: flex;
   justify-content: space-evenly;
+  flex-wrap: wrap;
 }
 
 .caja {
@@ -42,15 +43,26 @@ h1 {
   text-align: center;
 }
 
-article{
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+article {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
 }
 
-img{
-    width: 80px;
-    border: solid rgb(129, 6, 6);
+.caja img {
+  width: 80px;
+  border: solid rgb(129, 6, 6);
+  margin-top: 10px;
 }
 
-.caja img{
-    margin-top: 10px; 
+h3{
+      font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    padding-top: 50px;
+    padding-left: 50px;
+}
+
+.imgcss{
+    padding-left: 50px;
 }
